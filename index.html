@@ -6,19 +6,39 @@
     <meta name="description" content="Explore Max’s independent web apps, browser extensions, and automation tools, from word recall to faster searches.">
     <meta name="theme-color" content="#0e1110">
     <title>maxeleron.dev · Independent Developer Hub</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="canonical" href="https://maxeleron.dev/">
+    <meta property="og:title" content="maxeleron.dev · Independent Developer Hub">
+    <meta property="og:description" content="Explore Max’s independent web apps, browser extensions, and automation tools, from word recall to faster searches.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://maxeleron.dev/">
+    <meta property="og:site_name" content="maxeleron.dev">
+    <meta property="og:image" content="https://maxeleron.dev/social-preview.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="maxeleron.dev wordmark beside an emerald lightning emblem on a dark background">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="maxeleron.dev · Independent Developer Hub">
+    <meta name="twitter:description" content="Explore Max’s independent web apps, browser extensions, and automation tools, from word recall to faster searches.">
+    <meta name="twitter:image" content="https://maxeleron.dev/social-preview.png">
+    <meta name="twitter:image:alt" content="maxeleron.dev wordmark beside an emerald lightning emblem on a dark background">
+    <link rel="icon" href="./favicon.ico" sizes="16x16 32x32 48x48">
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" sizes="any">
     <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="site-header">
         <div class="container header-inner">
             <a class="brand" href="./">
-                <span class="brand-mark" aria-hidden="true">⚡︎</span>
+                <img class="brand-mark" src="./favicon.svg" width="32" height="32" alt="">
                 <span>maxeleron.dev</span>
             </a>
             <nav class="site-nav" aria-label="Main navigation">
-                <a href="#projects">Projects</a>
+                <a href="./projects/">Projects</a>
+                <a href="./resources/">Resources</a>
                 <a href="#about">About</a>
                 <a href="https://github.com/maxeleron">GitHub</a>
                 <a class="contact-link" href="#contact">Contact</a>
@@ -58,7 +78,10 @@
                     <p class="project-description">Memorize a sequence of words, then try to recall them in the same order.</p>
                     <div class="project-details">
                         <p class="project-stack">HTML, CSS, JavaScript</p>
-                        <a class="text-link" href="https://maxeleron.dev/apps/wordschains/" aria-label="Launch app: WordsChains">Launch app <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        <div class="project-actions">
+                            <a class="text-link" href="projects/wordschains/" aria-label="View project: WordsChains">View project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                            <a class="text-link" href="https://maxeleron.dev/apps/wordschains/" aria-label="Launch app: WordsChains">Launch app <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        </div>
                     </div>
                 </article>
                 <article class="project-card project-card--impuls">
@@ -72,7 +95,10 @@
                     <p class="project-description">Practice German word forms with short drills that bring missed answers back for another try.</p>
                     <div class="project-details">
                         <p class="project-stack">HTML, CSS, JavaScript</p>
-                        <a class="text-link" href="https://maxeleron.dev/apps/impuls/" aria-label="Launch app: IMPULS">Launch app <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        <div class="project-actions">
+                            <a class="text-link" href="projects/impuls/" aria-label="View project: IMPULS">View project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                            <a class="text-link" href="https://maxeleron.dev/apps/impuls/" aria-label="Launch app: IMPULS">Launch app <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        </div>
                     </div>
                 </article>
                 <article class="project-card project-card--myro">
@@ -84,6 +110,9 @@
                         </div>
                     </div>
                     <p class="project-description">Use keyboard shortcuts to switch models and run common actions in AI chat interfaces.</p>
+                    <div class="project-details">
+                        <a class="text-link" href="projects/myro-ai-hotkeys/" aria-label="View project: Myro AI Hotkeys">View project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    </div>
                 </article>
                 <article class="project-card project-card--emma">
                     <div class="project-header">
@@ -93,7 +122,10 @@
                             <h3>Emma Search</h3>
                         </div>
                     </div>
-                    <p class="project-description">Build search queries from templates, selected text, and advanced search operators.</p>
+                    <p class="project-description">A browser extension focused on customizing the search results page.</p>
+                    <div class="project-details">
+                        <a class="text-link" href="projects/emma-search/" aria-label="View project: Emma Search">View project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    </div>
                 </article>
             </div>
         </section>
@@ -109,13 +141,14 @@
             <div>
                 <a class="footer-brand" href="./">maxeleron.dev</a>
                 <p class="copyright">© 2026 Max</p>
+                <a class="text-link" href="./resources/">Resources</a>
             </div>
             <div class="footer-contact">
                 <h2 id="contact-heading">Contact</h2>
                 <ul class="contact-links">
                     <li><a href="mailto:maxeleron@gmail.com">Email</a></li>
                     <li><a href="https://github.com/maxeleron">GitHub</a></li>
-                    <li><a href="https://linkedin.com/in/maxeleron">LinkedIn</a></li>
+                    <li><a href="https://www.linkedin.com/in/max-ponomarenko-839860106/">LinkedIn</a></li>
                     <li><a href="https://t.me/maxeleron">Telegram</a></li>
                     <li><a href="https://discord.com/users/1190372469022920829">Discord</a></li>
                 </ul>

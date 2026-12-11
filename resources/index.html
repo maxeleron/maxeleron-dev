@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="The maxeleron.dev download library is being prepared for scripts, utilities, templates, and learning materials.">
+    <meta name="theme-color" content="#0e1110">
+    <title>Resources &amp; Downloads · maxeleron.dev</title>
+    <link rel="canonical" href="https://maxeleron.dev/resources/">
+    <meta name="robots" content="noindex, follow">
+    <meta property="og:title" content="Resources &amp; Downloads · maxeleron.dev">
+    <meta property="og:description" content="The maxeleron.dev download library is being prepared for scripts, utilities, templates, and learning materials.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://maxeleron.dev/resources/">
+    <meta property="og:site_name" content="maxeleron.dev">
+    <meta property="og:image" content="https://maxeleron.dev/social-preview.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="maxeleron.dev wordmark beside an emerald lightning emblem on a dark background">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Resources &amp; Downloads · maxeleron.dev">
+    <meta name="twitter:description" content="The maxeleron.dev download library is being prepared for scripts, utilities, templates, and learning materials.">
+    <meta name="twitter:image" content="https://maxeleron.dev/social-preview.png">
+    <meta name="twitter:image:alt" content="maxeleron.dev wordmark beside an emerald lightning emblem on a dark background">
+    <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" sizes="any">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="../">
+                <img class="brand-mark" src="../favicon.svg" width="32" height="32" alt="">
+                maxeleron.dev
+            </a>
+            <nav class="site-nav" aria-label="Main navigation">
+                <a href="../projects/">Projects</a>
+                <a href="./" aria-current="page">Resources</a>
+                <a href="../#about">About</a>
+                <a href="https://github.com/maxeleron">GitHub</a>
+                <a class="contact-link" href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container catalog resources" id="main-content" tabindex="-1">
+        <div class="catalog-intro">
+            <h1>Resources <span>&amp; Downloads</span></h1>
+            <p>Practical scripts, utilities, templates, and learning materials for better digital workflows.</p>
+        </div>
+
+        <form class="catalog-filters" id="resource-filters" role="search" aria-label="Resource library" hidden>
+            <div class="catalog-search">
+                <label for="resource-search">Search resources</label>
+                <div class="search-field">
+                    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                    <input id="resource-search" type="search" placeholder="Name or format" autocomplete="off">
+                </div>
+            </div>
+            <div class="catalog-search resource-category">
+                <label for="resource-category">Category</label>
+                <select id="resource-category">
+                    <option value="">All categories</option>
+                </select>
+            </div>
+        </form>
+
+        <div class="catalog-summary" id="resource-summary" hidden>
+            <p id="resource-count" role="status"></p>
+            <button class="catalog-reset text-link" type="reset" form="resource-filters">Clear filters</button>
+        </div>
+
+        <div class="project-grid" id="resource-grid">
+            <!-- Add approved resource cards here and remove the library empty state below. See README.md. -->
+        </div>
+        <section class="catalog-empty" id="resource-library-empty" aria-labelledby="resource-library-heading">
+            <h2 id="resource-library-heading">Resource library</h2>
+            <p>The resource library is being prepared. Downloadable materials will appear here as they become available.</p>
+        </section>
+        <section class="catalog-empty" id="resource-no-results" aria-labelledby="resource-no-results-heading" hidden>
+            <h2 id="resource-no-results-heading">No matching resources</h2>
+            <p>Try a different search or clear the filters to see all resources.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer" id="contact" aria-labelledby="contact-heading">
+        <div class="container footer-inner">
+            <div>
+                <a class="footer-brand" href="../">maxeleron.dev</a>
+                <p class="copyright">© 2026 Max</p>
+                <a class="text-link" href="./" aria-current="page">Resources</a>
+            </div>
+            <div class="footer-contact">
+                <h2 id="contact-heading">Contact</h2>
+                <ul class="contact-links">
+                    <li><a href="mailto:maxeleron@gmail.com">Email</a></li>
+                    <li><a href="https://github.com/maxeleron">GitHub</a></li>
+                    <li><a href="https://www.linkedin.com/in/max-ponomarenko-839860106/">LinkedIn</a></li>
+                    <li><a href="https://t.me/maxeleron">Telegram</a></li>
+                    <li><a href="https://discord.com/users/1190372469022920829">Discord</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const resources = Array.from(document.querySelectorAll('#resource-grid > article'), card => ({
+            card,
+            category: card.querySelector('.project-category').textContent.trim(),
+            searchText: card.textContent.toLowerCase()
+        }));
+
+        if (resources.length) {
+            const filters = document.querySelector('#resource-filters');
+            const search = document.querySelector('#resource-search');
+            const category = document.querySelector('#resource-category');
+            const summary = document.querySelector('#resource-summary');
+            const count = document.querySelector('#resource-count');
+            const grid = document.querySelector('#resource-grid');
+            const noResults = document.querySelector('#resource-no-results');
+
+            const categories = new Set(resources.map(resource => resource.category));
+            for (const name of [...categories].sort((a, b) => a.localeCompare(b))) {
+                category.add(new Option(name, name));
+            }
+
+            function updateResources() {
+                const terms = search.value.toLowerCase().trim().split(/\s+/u);
+                let visible = 0;
+                for (const resource of resources) {
+                    const matchesCategory = !category.value || resource.category === category.value;
+                    const matchesSearch = terms.every(term => resource.searchText.includes(term));
+                    resource.card.hidden = !(matchesCategory && matchesSearch);
+                    visible += Number(!resource.card.hidden);
+                }
+
+                const label = visible === 1 ? '1 resource' : `${visible} resources`;
+                if (count.textContent !== label) count.textContent = label;
+                grid.hidden = visible === 0;
+                noResults.hidden = visible !== 0;
+            }
+
+            search.addEventListener('input', updateResources);
+            category.addEventListener('change', updateResources);
+            filters.addEventListener('submit', event => event.preventDefault());
+            filters.addEventListener('reset', () => {
+                setTimeout(() => {
+                    updateResources();
+                    search.focus();
+                }, 0);
+            });
+            window.addEventListener('pageshow', updateResources);
+            updateResources();
+            filters.hidden = false;
+            summary.hidden = false;
+        }
+    </script>
+</body>
+</html>
